@@ -39,6 +39,7 @@ secrets/
 .idea/
 *.swp
 .turbo
+*.tsbuildinfo
 
 # vercel
 .vercel
