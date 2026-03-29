@@ -1,0 +1,11 @@
+# 在仓库根目录执行: forge build --root contracts
+# 需安装 Foundry: https://book.getfoundry.sh/getting-started/installation
+[profile.default]
+src = "."
+out = "out"
+libs = ["../node_modules"]
+solc_version = "0.8.20"
+optimizer = true
+optimizer_runs = 200
+via_ir = false
+remappings = ["@openzeppelin/contracts/=../node_modules/@openzeppelin/contracts/"]
