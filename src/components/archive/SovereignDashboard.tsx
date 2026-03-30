@@ -1,7 +1,7 @@
 "use client";
 
 import { YONDER_AURA_ABI, YONDER_CONTRACT_ADDRESS } from "@/lib/contracts";
-import { YONDER_CHAIN_ID } from "@/lib/contracts/config";
+import { YONDER_CHAIN_ID, YONDER_EXPLORER_BASE } from "@/lib/contracts/config";
 import { formatAddressShort } from "@/lib/format-address";
 import { useLocale } from "@/i18n/LocaleProvider";
 import {
@@ -33,8 +33,6 @@ type TimelineRow = {
   title: string;
   detail: string;
 };
-
-const ETH_SEPOLIA_EXPLORER = "https://sepolia.etherscan.io";
 
 function formatWei(wei: bigint): string {
   const n = Number(wei) / 1e18;
@@ -337,7 +335,7 @@ export function SovereignDashboard({
                           : t("sovereign_ts_unavailable")}
                         {" · "}
                         <a
-                          href={`${ETH_SEPOLIA_EXPLORER}/block/${row.blockNumber.toString()}`}
+                          href={`${YONDER_EXPLORER_BASE}/block/${row.blockNumber.toString()}`}
                           target="_blank"
                           rel="noreferrer"
                           className="text-ember underline decoration-line underline-offset-2 hover:text-ink"

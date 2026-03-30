@@ -34,7 +34,7 @@ export default function HomePage() {
         />
         <div className="relative z-10 mx-auto flex min-h-[min(78vh,560px)] max-w-6xl flex-col justify-end px-5 pb-16 pt-28 sm:px-8 sm:pb-20 sm:pt-32 md:justify-center md:pb-24 md:pt-24">
           <p className="font-mono text-[10px] uppercase tracking-[0.45em] text-white/65">
-            YONDER · Sepolia
+            YONDER · Base Sepolia
           </p>
           <h1 className="mt-6 max-w-2xl text-balance font-display text-[clamp(1.75rem,4.2vw,3rem)] font-normal leading-[1.12] tracking-tight text-white">
             {t("home_hero_title")}

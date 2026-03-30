@@ -24,7 +24,7 @@ const cinzel = Cinzel({
 export const metadata: Metadata = {
   title: "YONDER — digital luxury on-chain",
   description:
-    "Minimal, on-chain, collectible digital luxury. Ethereum Sepolia.",
+    "Minimal, on-chain, collectible digital luxury. Base Sepolia.",
 };
 
 export default function RootLayout({

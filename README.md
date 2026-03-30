@@ -10,7 +10,7 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Wagmi](https://img.shields.io/badge/Wagmi-2-000000?logo=ethereum&logoColor=white)](https://wagmi.sh/)
 [![Viem](https://img.shields.io/badge/Viem-2-000000?logo=ethereum&logoColor=white)](https://viem.sh/)
-[![Ethereum Sepolia](https://img.shields.io/badge/Network-Sepolia-627EEA?logo=ethereum&logoColor=white)](https://sepolia.dev/)
+[![Base Sepolia](https://img.shields.io/badge/Network-Base%20Sepolia-0052FF?logo=base&logoColor=white)](https://docs.base.org/docs/network-information#base-sepolia-testnet)
 
 ### Production
 
@@ -32,11 +32,11 @@
 
 ## Overview
 
-**YONDER** is a **Next.js 14** web application for a discreet digital-asset protocol on **Ethereum Sepolia**: users encrypt manuscript-class files locally, upload ciphertext and public manifests, mint **ERC-721** “Aura” tokens, and browse holdings by `tokenId` with optional secondary-market flows. The UI follows an **editorial, institution-grade** visual language (auction-house–inspired layout, serif/display typography, restrained palette).
+**YONDER** is a **Next.js 14** web application for a discreet digital-asset protocol on **Base Sepolia**: users encrypt manuscript-class files locally, upload ciphertext and public manifests, mint **ERC-721** “Aura” tokens, and browse holdings by `tokenId` with optional secondary-market flows. The UI follows an **editorial, institution-grade** visual language (auction-house–inspired layout, serif/display typography, restrained palette).
 
 The **production deployment** is live at **[yonderaura.art](https://www.yonderaura.art/)** (Vercel or equivalent).
 
-**中文简述：** YONDER 是以太坊 Sepolia 上的链上数字藏品前端：本地加密文稿、IPFS/自建存储上传、铸造 Aura NFT、按编号归档阅览与叙事页展示，界面采用拍卖行式浅色编辑排版。**线上站点：** [yonderaura.art](https://www.yonderaura.art/)
+**中文简述：** YONDER 是 Base Sepolia 上的链上数字藏品前端：本地加密文稿、IPFS/自建存储上传、铸造 Aura NFT、按编号归档阅览与叙事页展示，界面采用拍卖行式浅色编辑排版。**线上站点：** [yonderaura.art](https://www.yonderaura.art/)
 
 ---
 
@@ -48,7 +48,7 @@ The **production deployment** is live at **[yonderaura.art](https://www.yonderau
 | **Archive (`/archive`)** | Query `getAura` by token id, grid of aura cards, per-token detail with public reading panel and marketplace panel (list / Dutch auction / buy) where applicable. |
 | **Lore (`/narrative`)** | Brand narrative copy (i18n). |
 | **i18n** | Chinese / English via `LocaleProvider` and message dictionaries. |
-| **Wallet** | **ConnectKit** + **Wagmi** + **Viem** on Sepolia. |
+| **Wallet** | **ConnectKit** + **Wagmi** + **Viem** on Base Sepolia. |
 
 ---
 
@@ -122,7 +122,7 @@ cp .env.example .env.local
 | Variable | Role |
 |----------|------|
 | `NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID` | WalletConnect / ConnectKit |
-| `NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS` | Deployed Aura contract (Sepolia) |
+| `NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS` | Deployed Aura contract (Base Sepolia) |
 | `NEXT_PUBLIC_YONDER_STORAGE_PUBLIC_BASE` | Public gateway base for manifest & assets |
 | `NEXT_PUBLIC_APP_URL` | **Canonical site URL** — use `https://www.yonderaura.art` for production (wallet metadata / ConnectKit) |
 | `YONDER_STORAGE_UPLOAD_URL` / `YONDER_STORAGE_API_KEY` | Server-side upload target (or Pinata JWT if used) |

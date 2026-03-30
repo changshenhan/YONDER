@@ -7,9 +7,8 @@ import {
   hasConfiguredStoragePublicBase,
   publicUrlForStorageKey,
 } from "@/lib/storage/urls";
+import { YONDER_EXPLORER_BASE } from "@/lib/contracts/config";
 import { useEffect, useState } from "react";
-
-const ETH_SEPOLIA_ADDR = "https://sepolia.etherscan.io/address";
 
 export type PublicReadingPanelProps = {
   publicManifestCid: string;
@@ -106,7 +105,7 @@ export function PublicReadingPanel({
             <p className="font-serif text-xs leading-relaxed text-ink">
               <span className="text-stone">{t("archive_holder")}</span>
               <a
-                href={`${ETH_SEPOLIA_ADDR}/${ownerAddress}`}
+                href={`${YONDER_EXPLORER_BASE}/address/${ownerAddress}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-mono text-[11px] text-emerald-800 underline-offset-4 hover:underline"
@@ -121,7 +120,7 @@ export function PublicReadingPanel({
             >
               <span className="text-stone">{t("archive_creator")}</span>
               <a
-                href={`${ETH_SEPOLIA_ADDR}/${creatorAddress}`}
+                href={`${YONDER_EXPLORER_BASE}/address/${creatorAddress}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-mono text-[11px] text-emerald-800 underline-offset-4 hover:underline"

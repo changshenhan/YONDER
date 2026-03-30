@@ -11,12 +11,12 @@ export const en: Record<MessageKey, string> = {
   lang_label: "Language",
   footer_tagline: "On-chain, luxury is a silence meant to be read aloud.",
   home_subtitle:
-    "A discreet asset protocol on Ethereum Sepolia. Encrypt, anchor, transfer.",
+    "A discreet asset protocol on Base Sepolia. Encrypt, anchor, transfer.",
   home_cta_forge_1: "ENTER THE FORGE",
   home_cta_forge_2: "Open the forge",
   home_cta_archive_1: "BROWSE THE ARCHIVE",
   home_cta_archive_2: "Browse the archive",
-  home_footer_tags: "ethereum sepolia · stealth delivery · erc-721",
+  home_footer_tags: "base sepolia · stealth delivery · erc-721",
   home_hero_title: "Transmute truth into eternal aura",
   home_explore: "Discover",
   home_feature_forge:
@@ -110,11 +110,12 @@ export const en: Record<MessageKey, string> = {
   mint_err_rejected: "Transaction was not signed — mint has not started.",
   mint_err_wallet_session:
     "WalletConnect session expired: refresh, disconnect and reconnect; if using QR, confirm promptly on your phone.",
-  mint_err_gas: "Not enough Sepolia ETH for gas — use a faucet and retry.",
+  mint_err_gas:
+    "Not enough ETH on Base Sepolia for gas — use a Base Sepolia faucet and retry.",
   mint_err_chain:
-    "Wrong network: switch your wallet to Ethereum Sepolia (chain id 11155111).",
+    "Wrong network: switch your wallet to Base Sepolia (chain id 84532).",
   mint_err_rpc:
-    "RPC rejected parameters. Check NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS is the deployed YonderAura contract, not your wallet; ensure Sepolia.",
+    "RPC rejected parameters. Check NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS is the deployed YonderAura contract, not your wallet; ensure Base Sepolia.",
   mint_err_duplicate:
     "This hash already exists on-chain; the same work cannot be minted twice.",
   mint_err_owner: "Only the contract owner address may mint.",
@@ -134,7 +135,7 @@ export const en: Record<MessageKey, string> = {
   aura_mint_need_ack: "Confirm above before minting",
   aura_mint_progress: "Inscribing on-chain…",
   aura_mint_success: "Anchored successfully",
-  aura_mint_explorer: "View on Etherscan",
+  aura_mint_explorer: "View on Basescan",
   mp_no_contract: "Contract address not configured — trading unavailable.",
   mp_connect: "Connect wallet to trade.",
   mp_tab_fixed: "Fixed price",
@@ -164,9 +165,9 @@ export const en: Record<MessageKey, string> = {
   mp_dutch_flow: "Dutch · flow of time",
   sovereign_bar_aria: "Sovereignty confirmed — open for mint and transfer history",
   sovereign_hash_line: "Digest · {hash}",
-  sovereign_modal_title: "Sepolia · chronicle",
+  sovereign_modal_title: "Base Sepolia · chronicle",
   sovereign_wrong_chain:
-    "Wallet network may differ from Sepolia; public records below still apply. Switch to Sepolia to verify txs.",
+    "Wallet network may differ from Base Sepolia; public records below still apply. Switch to Base Sepolia to verify txs.",
   sovereign_loading_events: "Loading events…",
   sovereign_events_fail: "Could not connect to the read-only node.",
   sovereign_events_error: "Could not read on-chain events.",
@@ -200,7 +201,7 @@ export const en: Record<MessageKey, string> = {
   aura_card_contract: "Contract address not configured",
   aura_card_loading: "Loading aura…",
   aura_card_no_data:
-    "No data — check NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS matches Sepolia deployment and ABI includes getAura.",
+    "No data — check NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS matches Base Sepolia deployment and ABI includes getAura.",
   aura_card_void: "No aura at this id — not minted or reverted.",
   aura_card_cta: "Open aura",
   aura_card_hint: "Public reading and secondary market on this page",

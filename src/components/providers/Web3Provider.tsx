@@ -2,7 +2,7 @@
 
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ConnectKitProvider, getDefaultConfig } from "connectkit";
-import { sepolia } from "viem/chains";
+import { baseSepolia } from "viem/chains";
 import { WagmiProvider, createConfig, http } from "wagmi";
 import { type ReactNode, useState } from "react";
 
@@ -10,9 +10,9 @@ const projectId = process.env.NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID ?? "";
 
 const wagmiConfig = createConfig(
   getDefaultConfig({
-    chains: [sepolia],
+    chains: [baseSepolia],
     transports: {
-      [sepolia.id]: http(),
+      [baseSepolia.id]: http(),
     },
     walletConnectProjectId: projectId,
     appName: "YONDER",

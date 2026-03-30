@@ -246,7 +246,7 @@ export function MarketplacePanel({ tokenId }: MarketplacePanelProps) {
 
         const text = buildTransferDeedText(
           {
-            chainName: "Ethereum Sepolia",
+            chainName: "Base Sepolia",
             chainId: YONDER_CHAIN_ID,
             tokenId,
             buyer: address,

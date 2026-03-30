@@ -9,12 +9,12 @@ export const zh = {
   lang_label: "语言",
   footer_tagline: "在链上，奢侈品是一段可被朗读的沉默。",
   home_subtitle:
-    "一个基于以太坊 Sepolia 的隐秘资产协议。加密、锚定、交接。",
+    "一个基于 Base Sepolia 的隐秘资产协议。加密、锚定、交接。",
   home_cta_forge_1: "ENTER THE FORGE",
   home_cta_forge_2: "前往铸造",
   home_cta_archive_1: "BROWSE THE ARCHIVE",
   home_cta_archive_2: "谛视归档",
-  home_footer_tags: "ethereum sepolia · stealth delivery · erc-721",
+  home_footer_tags: "base sepolia · stealth delivery · erc-721",
   home_hero_title: "将真理淬炼为永恒的灵光",
   home_explore: "探索",
   home_feature_forge: "在工坊中本地加密文稿并铸造链上藏品。",
@@ -106,11 +106,12 @@ export const zh = {
   mint_err_rejected: "你在门槛前驻足未签——仪式尚未开始，灵光仍在等待你的首肯。",
   mint_err_wallet_session:
     "WalletConnect 会话已过期：请刷新本页，断开钱包后重新连接；若用扫码，请在手机上尽快确认。",
-  mint_err_gas: "Sepolia ETH 不足以支付 gas：请从水龙头领取测试币后再试。",
+  mint_err_gas:
+    "Base Sepolia 上 ETH 不足以支付 gas：请从 Base Sepolia 水龙头领取测试币后再试。",
   mint_err_chain:
-    "当前钱包网络与站点不一致：请在钱包中切换到以太坊 Sepolia（Chain ID 11155111）。",
+    "当前钱包网络与站点不一致：请在钱包中切换到 Base Sepolia（Chain ID 84532）。",
   mint_err_rpc:
-    "节点拒绝了本次调用的参数。请核对：NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS 必须是已部署的 YonderAura 合约地址，不能填成你的钱包地址；并确认钱包在 Sepolia 上。",
+    "节点拒绝了本次调用的参数。请核对：NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS 必须是已部署的 YonderAura 合约地址，不能填成你的钱包地址；并确认钱包在 Base Sepolia 上。",
   mint_err_duplicate:
     "此哈希已在彼岸留下印记；同一灵光不可两度刻入永恒。若执意更新，请先择取另一份真理。",
   mint_err_owner: "你不是此契约的执掌者——唯有合约 owner 地址得以刻写灵光。",
@@ -130,7 +131,7 @@ export const zh = {
   aura_mint_need_ack: "勾选上方确认后，方可开启仪式",
   aura_mint_progress: "正在将灵光刻入永恒之链...",
   aura_mint_success: "灵光已成功锚定",
-  aura_mint_explorer: "在 Etherscan 上谛视此笔仪式",
+  aura_mint_explorer: "在 Basescan 上谛视此笔仪式",
   mp_no_contract: "未配置合约地址，无法流通。",
   mp_connect: "连接钱包以参与流通仪式。",
   mp_tab_fixed: "固定定价",
@@ -160,9 +161,9 @@ export const zh = {
   mp_dutch_flow: "荷式 · 时间之流",
   sovereign_bar_aria: "主权已确认，点击查看铸造与交付历史",
   sovereign_hash_line: "原始哈希 · {hash}",
-  sovereign_modal_title: "Sepolia · 灵光纪年",
+  sovereign_modal_title: "Base Sepolia · 灵光纪年",
   sovereign_wrong_chain:
-    "当前钱包网络与以太坊 Sepolia 不一致时，仍可读取下方公开链上记录；建议在钱包中切换至 Sepolia 以核对交易。",
+    "当前钱包网络与 Base Sepolia 不一致时，仍可读取下方公开链上记录；建议在钱包中切换至 Base Sepolia 以核对交易。",
   sovereign_loading_events: "载入链上事件…",
   sovereign_events_fail: "无法连接只读节点。",
   sovereign_events_error: "无法读取链上事件。",
@@ -196,7 +197,7 @@ export const zh = {
   aura_card_contract: "契约地址未显影",
   aura_card_loading: "读取灵光…",
   aura_card_no_data:
-    "链上无返回数据——请确认 NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS 与部署网络一致（以太坊 Sepolia），且 ABI 含 getAura。",
+    "链上无返回数据——请确认 NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS 与部署网络一致（Base Sepolia），且 ABI 含 getAura。",
   aura_card_void: "此编号在彼岸无回响——或尚未铸成，或已被虚空吞没。",
   aura_card_cta: "灵光重现",
   aura_card_hint: "公开阅览与二级市场在此页",

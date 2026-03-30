@@ -4,7 +4,7 @@ import { MarketplacePanel } from "@/components/archive/MarketplacePanel";
 import { PublicReadingPanel } from "@/components/archive/PublicReadingPanel";
 import { SovereignDashboard } from "@/components/archive/SovereignDashboard";
 import { YONDER_AURA_ABI, YONDER_CONTRACT_ADDRESS } from "@/lib/contracts";
-import { YONDER_CHAIN_ID } from "@/lib/contracts/config";
+import { YONDER_CHAIN_ID, YONDER_EXPLORER_BASE } from "@/lib/contracts/config";
 import { formatAddressShort } from "@/lib/format-address";
 import { useLocale } from "@/i18n/LocaleProvider";
 import Link from "next/link";
@@ -64,7 +64,6 @@ export default function ArchiveAuraPage() {
     | undefined;
 
   const owner = ownerAddress as `0x${string}` | undefined;
-  const ETH_SEPOLIA_ADDR = "https://sepolia.etherscan.io/address";
 
   return (
     <div className="mx-auto w-full max-w-4xl flex-1 px-5 py-12 sm:px-8 sm:py-16">
@@ -98,7 +97,7 @@ export default function ArchiveAuraPage() {
               <p className="mt-2 font-serif text-sm leading-relaxed text-ink">
                 <span className="text-stone">{t("archive_holder")}</span>
                 <a
-                  href={`${ETH_SEPOLIA_ADDR}/${owner}`}
+                  href={`${YONDER_EXPLORER_BASE}/address/${owner}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="ml-1 font-mono text-[12px] text-emerald-800 underline-offset-4 hover:underline"
@@ -110,7 +109,7 @@ export default function ArchiveAuraPage() {
             <p className="mt-2 font-serif text-sm leading-relaxed text-ink">
               <span className="text-stone">{t("archive_creator")}</span>
               <a
-                href={`${ETH_SEPOLIA_ADDR}/${aura.creator}`}
+                href={`${YONDER_EXPLORER_BASE}/address/${aura.creator}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ml-1 font-mono text-[12px] text-emerald-800 underline-offset-4 hover:underline"

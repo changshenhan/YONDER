@@ -2,6 +2,7 @@
 
 import { useLocale } from "@/i18n/LocaleProvider";
 import { useAccount } from "wagmi";
+import { YONDER_EXPLORER_BASE } from "@/lib/contracts/config";
 import { useId, useState, type ReactNode } from "react";
 
 export type AuraMintState = {
@@ -40,8 +41,6 @@ function formatRitualTimestamp(
     hour12: false,
   });
 }
-
-const ETH_SEPOLIA_EXPLORER_TX = "https://sepolia.etherscan.io/tx";
 
 export function AuraContract({
   originalSha256Hex,
@@ -220,7 +219,7 @@ export function AuraContract({
                   {mint.txHash}
                 </p>
                 <a
-                  href={`${ETH_SEPOLIA_EXPLORER_TX}/${mint.txHash}`}
+                  href={`${YONDER_EXPLORER_BASE}/tx/${mint.txHash}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block font-serif text-sm text-ember underline-offset-4 transition hover:text-ink hover:underline"
