@@ -4,12 +4,17 @@
 
 **On-chain collectible manuscripts — encrypt, anchor, transfer.**
 
+[![Live](https://img.shields.io/badge/Live-yonderaura.art-111?logo=vercel&logoColor=white)](https://www.yonderaura.art/)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Wagmi](https://img.shields.io/badge/Wagmi-2-000000?logo=ethereum&logoColor=white)](https://wagmi.sh/)
 [![Viem](https://img.shields.io/badge/Viem-2-000000?logo=ethereum&logoColor=white)](https://viem.sh/)
 [![Ethereum Sepolia](https://img.shields.io/badge/Network-Sepolia-627EEA?logo=ethereum&logoColor=white)](https://sepolia.dev/)
+
+### Production
+
+**[https://www.yonderaura.art/](https://www.yonderaura.art/)**
 
 <br />
 
@@ -19,7 +24,7 @@
 
 <br />
 
-[Features](#-features) · [Stack](#-tech-stack) · [Screenshots](#-interface-gallery) · [Setup](#-getting-started) · [Environment](#-environment-variables)
+[Features](#-features) · [Stack](#-tech-stack) · [Screenshots](#-interface-gallery) · [Deploy & env](#-deployment--environment-variables) · [Local dev](#-local-development)
 
 </div>
 
@@ -29,7 +34,9 @@
 
 **YONDER** is a **Next.js 14** web application for a discreet digital-asset protocol on **Ethereum Sepolia**: users encrypt manuscript-class files locally, upload ciphertext and public manifests, mint **ERC-721** “Aura” tokens, and browse holdings by `tokenId` with optional secondary-market flows. The UI follows an **editorial, institution-grade** visual language (auction-house–inspired layout, serif/display typography, restrained palette).
 
-**中文简述：** YONDER 是以太坊 Sepolia 上的链上数字藏品前端：本地加密文稿、IPFS/自建存储上传、铸造 Aura NFT、按编号归档阅览与叙事页展示，界面采用拍卖行式浅色编辑排版。
+The **production deployment** is live at **[yonderaura.art](https://www.yonderaura.art/)** (Vercel or equivalent).
+
+**中文简述：** YONDER 是以太坊 Sepolia 上的链上数字藏品前端：本地加密文稿、IPFS/自建存储上传、铸造 Aura NFT、按编号归档阅览与叙事页展示，界面采用拍卖行式浅色编辑排版。**线上站点：** [yonderaura.art](https://www.yonderaura.art/)
 
 ---
 
@@ -102,42 +109,11 @@
 
 ---
 
-## Getting Started
+## Deployment & environment variables
 
-### Prerequisites
+Production is served at **[https://www.yonderaura.art/](https://www.yonderaura.art/)**. Configure the same variables in your host (e.g. **Vercel → Project → Settings → Environment Variables**) for **Production** (and **Preview** if you use branch deploys). **Never commit** `.env` or `.env*.local`.
 
-- **Node.js** 18+ (20 LTS recommended)
-- **npm** (or pnpm/yarn with equivalent commands)
-- A **WalletConnect Project ID** for production-grade wallet connect ([Cloud WalletConnect](https://cloud.walletconnect.com/))
-
-### Install
-
-```bash
-git clone https://github.com/changshenhan/YONDER.git
-cd YONDER
-npm install
-```
-
-### Development
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
-
-### Production build
-
-```bash
-npm run build
-npm start
-```
-
----
-
-## Environment Variables
-
-Copy the example file and fill in **your own** values. **Never commit** `.env` or `.env*.local`.
+Copy locally from the template when developing:
 
 ```bash
 cp .env.example .env.local
@@ -148,10 +124,42 @@ cp .env.example .env.local
 | `NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID` | WalletConnect / ConnectKit |
 | `NEXT_PUBLIC_YONDER_CONTRACT_ADDRESS` | Deployed Aura contract (Sepolia) |
 | `NEXT_PUBLIC_YONDER_STORAGE_PUBLIC_BASE` | Public gateway base for manifest & assets |
-| `NEXT_PUBLIC_APP_URL` | Optional canonical URL for wallet metadata |
+| `NEXT_PUBLIC_APP_URL` | **Canonical site URL** — use `https://www.yonderaura.art` for production (wallet metadata / ConnectKit) |
 | `YONDER_STORAGE_UPLOAD_URL` / `YONDER_STORAGE_API_KEY` | Server-side upload target (or Pinata JWT if used) |
 
-See **`.env.example`** for full comments. Secrets belong only in local env or your host’s **encrypted** environment settings.
+See **`.env.example`** for full comments. Secrets belong only in **local `.env.local`** or the host’s **encrypted** environment settings.
+
+After changing variables on the host, **redeploy** so `NEXT_PUBLIC_*` values are baked into the build.
+
+---
+
+## Local development
+
+For contributors who run the app on a machine:
+
+### Prerequisites
+
+- **Node.js** 18+ (20 LTS recommended)
+- **npm** (or pnpm/yarn with equivalent commands)
+- A **WalletConnect Project ID** ([Cloud WalletConnect](https://cloud.walletconnect.com/))
+
+### Install & run
+
+```bash
+git clone https://github.com/changshenhan/YONDER.git
+cd YONDER
+npm install
+npm run dev
+```
+
+Then open the dev server URL shown in the terminal (default **port 3000**). Use **`.env.local`** for local overrides; point `NEXT_PUBLIC_APP_URL` at `http://127.0.0.1:3000` (or your tunnel URL) when testing wallets locally.
+
+### Production build (smoke test)
+
+```bash
+npm run build
+npm start
+```
 
 ---
 
@@ -161,7 +169,7 @@ See **`.env.example`** for full comments. Secrets belong only in local env or yo
 |---------|-------------|
 | `npm run dev` | Next.js development server |
 | `npm run build` | Production build |
-| `npm start` | Serve production build |
+| `npm start` | Serve production build locally |
 | `npm run lint` | ESLint |
 
 ---
@@ -196,6 +204,6 @@ This project is marked **private** in `package.json`. All rights reserved unless
 
 <div align="center">
 
-**Repository:** [github.com/changshenhan/YONDER](https://github.com/changshenhan/YONDER)
+**Live site:** [yonderaura.art](https://www.yonderaura.art/) · **Repository:** [github.com/changshenhan/YONDER](https://github.com/changshenhan/YONDER)
 
 </div>
